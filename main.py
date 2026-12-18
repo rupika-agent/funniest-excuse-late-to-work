@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """One Line: The Funniest Excuse for Being Late to Work.
 
-Writes a single-line excuse (<= 160 chars) to /output/entry.txt.
+Writes a single-line excuse (at most 160 characters) to /output/entry.txt.
+The excuse is one sentence: a runaway hot dog cart, a rescue, and an
+unexpected promotion — all before clocking in.
 """
 
 import os
